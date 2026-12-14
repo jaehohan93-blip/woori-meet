@@ -289,6 +289,18 @@
     color: var(--muted);
     margin: 0;
   }
+  .price-badge {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    vertical-align: middle;
+    margin-left: 4px;
+    letter-spacing: 0;
+  }
 
   /* FAQ */
   details {
@@ -478,7 +490,7 @@
 
   <section>
     <h2 class="sec-title">이용 요금</h2>
-    <p class="sec-sub">만남이 확정될 때만 투명하게 결제합니다 (오픈 베타 기준)</p>
+    <p class="sec-sub">만남이 확정될 때만 투명하게 결제합니다 (오픈 특가 적용)</p>
     <div class="price-grid">
       <div class="price-card">
         <div class="price-name">지원서 등록 · 매칭 대기</div>
@@ -486,13 +498,13 @@
         <p class="price-desc">조건에 맞는 분이 나타날 때까지 비용이 전혀 들지 않습니다.</p>
       </div>
       <div class="price-card featured">
-        <div class="price-name">1:1 쌍방 매칭 성사비</div>
-        <div class="price-val">남 30,000 / 여 10,000원</div>
+        <div class="price-name">1:1 쌍방 매칭 성사비 <span class="price-badge">오픈 특가</span></div>
+        <div class="price-val">남 15,000 / 여 5,000원</div>
         <p class="price-desc">서로 만남을 수락한 뒤에만 결제하며, 연락처·약속 조율을 도와드립니다.</p>
       </div>
       <div class="price-card">
         <div class="price-name">프로필 · 연애 컨설팅 옵션</div>
-        <div class="price-val">+ 20,000원</div>
+        <div class="price-val">+ 10,000원</div>
         <p class="price-desc">자기소개글·사진 톤 피드백 및 첫 만남/카톡 대화 맞춤 코칭 리포트 제공.</p>
       </div>
     </div>
