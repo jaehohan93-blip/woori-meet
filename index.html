@@ -519,7 +519,7 @@
     <h2 class="sec-title">1:1 소개팅 지원서</h2>
     <p class="sec-sub">작성하신 내용은 비공개로 보관되며 매칭 후보 검토에만 쓰입니다</p>
     <form class="form-box" id="applyForm"
-          action="https://docs.google.com/forms/d/e/1FAIpQLSd7IPkSIVjl4sph8pPFXS5cSOS7ypE33qkwKYbEpaUrr0c7_Q/formResponse"
+          action="https://script.google.com/macros/s/AKfycby6gzKVMx5OctWwxdBYbxLqDVKZpiRnxNiNmz38PPRsd6Q4JOXI6_x9W-3nEV24L1z1vw/exec"
           method="POST" target="wooriSink" accept-charset="UTF-8">
       <div class="form-grid">
         <div class="field">
@@ -603,8 +603,8 @@
   const banner = document.getElementById('resultBanner');
   const preview = document.getElementById('resultPreview');
 
-  // 제출은 페이지 이동 없이 숨은 iframe(POST)으로 구글 폼에 전달되고,
-  // 응답은 연결된 구글 시트에 한 줄씩 쌓입니다.
+  // 제출은 페이지 이동 없이 숨은 iframe(POST)으로 구글 Apps Script 웹 앱에 전달되고,
+  // 그 응답이 연결된 구글 시트에 한 줄씩 쌓입니다.
   form.addEventListener('submit', () => {
     const v = (id) => {
       const el = document.getElementById(id);
